@@ -89,6 +89,7 @@ python3 main.py \
     --port $COMFYUI_PORT \
     --disable-auto-launch \
     --disable-metadata \
+    --disable-smart-memory \
     $PERF_FLAGS \
     $EXTRA_PATHS_FLAG \
     > >(tee "$COMFY_LOG") 2>&1 &
@@ -147,6 +148,7 @@ if [ -n "$BROKEN_NODES" ]; then
             --port $COMFYUI_PORT \
             --disable-auto-launch \
             --disable-metadata \
+    --disable-smart-memory \
             &
         COMFYUI_PID=$!
 
